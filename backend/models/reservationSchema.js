@@ -22,7 +22,7 @@ const reservationSchema = new mongoose.Schema({
     phone: {
         type: String,
         required: true,
-        minLength: [10, 'Numéro de téléphone doit contenir au moins 10 chiffres'],
+        minLength: [9, 'Numéro de téléphone doit contenir au moins 9 chiffres'],
         maxLength: [15, 'Numéro de téléphone ne peut pas dépasser 15 chiffres'],
     },
     time: {

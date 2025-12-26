@@ -2,8 +2,7 @@ import ErrorHandler from '../error/error.js';
 import { Reservation } from '../models/reservationSchema.js';
 
 export const sendReservation = async (req, res, next) => {
-    const { firstName, lastName, email, phone, date, time } = req.body;
-
+const { firstName, lastName, email, phone, date, time } = req.body || {};
     if (!firstName || !lastName || !email || !phone || !date || !time) {
         return next(new ErrorHandler('Tous les champs sont requis', 400));
     }

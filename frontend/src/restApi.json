@@ -1,0 +1,174 @@
+{
+    "data": [
+        {
+            "ourQualities": [
+                {
+                    "id": 1,
+                    "image": "./quality_food.svg",
+                    "title": "CUISINE SÉNÉGALAISE DE QUALITÉ",
+                    "description": "Nos plats sont préparés avec des produits frais du terroir sénégalais, dans le respect des recettes traditionnelles transmises de génération en génération."
+                },
+                {
+                    "id": 2,
+                    "image": "./super_taste.svg",
+                    "title": "SAVEURS DU TERROIR",
+                    "description": "Chaque plat offre un goût authentique du Sénégal, avec des épices locales bien dosées pour une expérience riche et savoureuse."
+                },
+                {
+                    "id": 3,
+                    "image": "./fast_delivery.svg",
+                    "title": "SERVICE RAPIDE ET CHALEUREUX",
+                    "description": "Nous vous servons rapidement tout en garantissant la fraîcheur des plats et l’hospitalité sénégalaise légendaire."
+                }
+            ],
+            "dishes": [
+                {
+                    "id": 1,
+                    "image": "./dinner1.jpeg",
+                    "title": "Agneau rôti aux épices sénégalaises",
+                    "category": "Dinner"
+                },
+                {
+                    "id": 2,
+                    "image": "./dinner2.png",
+                    "title": "Saumon mariné façon Yassa",
+                    "category": "Dinner"
+                },
+                {
+                    "id": 3,
+                    "image": "./breakfast1.png",
+                    "title": "Poisson braisé à la sénégalaise",
+                    "category": "Breakfast"
+                },
+                {
+                    "id": 4,
+                    "image": "./dinner3.png",
+                    "title": "Dessert aux fruits tropicaux",
+                    "category": "Dinner"
+                },
+                {
+                    "id": 5,
+                    "image": "./lunch1.png",
+                    "title": "Burger au bœuf local grillé",
+                    "category": "Lunch"
+                },
+                {
+                    "id": 6,
+                    "image": "./dinner4.png",
+                    "title": "Soupe de fruits de mer épicée",
+                    "category": "Dinner"
+                },
+                {
+                    "id": 7,
+                    "image": "./dinner5.png",
+                    "title": "Spaghetti au poulet façon sénégalaise",
+                    "category": "Dinner"
+                },
+                {
+                    "id": 8,
+                    "image": "./dinner6.png",
+                    "title": "Poisson grillé à la braise",
+                    "category": "Dinner"
+                }
+            ],
+            "team": [
+                {
+                    "id": 1,
+                    "image": "./team_member_1.png",
+                    "name": "CHEIKH DIOP",
+                    "designation": "Fondateur & Chef principal"
+                },
+                {
+                    "id": 2,
+                    "image": "./team_member_2.png",
+                    "name": "AMADOU FALL",
+                    "designation": "Sous-chef"
+                },
+                {
+                    "id": 3,
+                    "image": "./team_member_3.png",
+                    "name": "IBRAHIMA NDIAYE",
+                    "designation": "Chef cuisine rapide"
+                },
+                {
+                    "id": 4,
+                    "image": "./team_member_4.png",
+                    "name": "MAMADOU SARR",
+                    "designation": "Chef senior"
+                }
+            ],
+            "testimonials": [
+                {
+                    "id": 1,
+                    "image": "./review1.png",
+                    "description": "Les plats sont excellents et rappellent vraiment la cuisine sénégalaise que l’on mange en famille. Un vrai régal.",
+                    "rating": 4,
+                    "userName": "Aïssatou Ba"
+                },
+                {
+                    "id": 2,
+                    "image": "./review2.png",
+                    "description": "Très bon accueil et nourriture savoureuse. On sent le savoir-faire local et la passion en cuisine.",
+                    "rating": 4.5,
+                    "userName": "Moussa Diallo"
+                },
+                {
+                    "id": 3,
+                    "image": "./review3.png",
+                    "description": "Un des meilleurs restaurants sénégalais que j’ai testés. Les plats sont bien servis et délicieux.",
+                    "rating": 5,
+                    "userName": "Fatou Ndiaye"
+                }
+            ],
+            "who_we_are": [
+                {
+                    "id": 1,
+                    "number": "14",
+                    "title": "Restaurants au Sénégal"
+                },
+                {
+                    "id": 2,
+                    "number": "20",
+                    "title": "Chefs sénégalais"
+                },
+                {
+                    "id": 3,
+                    "number": "08",
+                    "title": "Années d’expérience"
+                },
+                {
+                    "id": 4,
+                    "number": "200",
+                    "title": "Plats traditionnels"
+                }
+            ],
+            "navbarLinks": [
+                {
+                    "id": 1,
+                    "title": "Accueil",
+                    "link": "heroSection"
+                },
+                {
+                    "id": 2,
+                    "title": "À propos",
+                    "link": "about"
+                },
+                {
+                    "id": 3,
+                    "title": "Nos services",
+                    "link": "qualities"
+                },
+                {
+                    "id": 4,
+                    "title": "Notre équipe",
+                    "link": "team"
+                },
+                {
+                    "id": 5,
+                    "title": "Réservation",
+                    "link": "reservation"
+                }
+            ]
+        }
+    ]
+}
